@@ -74,3 +74,6 @@ massif.out.*
 *.log
 *.ior
 /ChangeLog
+
+# MPC-generated version stamp
+/ACE_wrappers/MPC/modules/.version
