@@ -15,7 +15,8 @@ namespace DCPS {
 
 #ifdef OPENDDS_TESTING_FEATURES
 #include <cstdlib>
-#ifdef _MSC_VER
+#if defined(_MSC_VER) || defined(__MINGW32__)
+// MinGW's CRT does not provide drand48; use the same fallback as MSVC.
 #define OPENDDS_DRAND48() (rand()*(1./RAND_MAX))
 #else
 #define OPENDDS_DRAND48 drand48
